@@ -1,0 +1,4 @@
+[[edge_functions]]
+function = "actualizar_estado"
+path = "/actualizar_estado"
+method = "POST"
