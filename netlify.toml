@@ -2,3 +2,15 @@
 function = "actualizar_estado"
 path = "/actualizar_estado"
 method = "POST"
+[[edge_functions]]
+function = "actualizar_ubicacion"
+path = "/actualizar_ubicacion"
+method = "POST"
+[[edge_functions]]
+function = "logout"
+path = "/logout"
+method = "POST"
+[[edge_functions]]
+function = "login"
+path = "/login"
+method = "POST"
